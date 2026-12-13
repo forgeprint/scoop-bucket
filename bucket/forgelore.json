@@ -1,0 +1,25 @@
+{
+  "version": "0.3.1",
+  "description": "Local-first, team-shared memory for coding agents",
+  "homepage": "https://github.com/forgeprint/forgelore",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_windows_amd64.exe#/forgelore.exe",
+      "hash": "db84dbb59111cc5d7d0b2db9993e99a190a77bc20345c71b78b4ab1ae42e8484"
+    },
+    "arm64": {
+      "url": "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_windows_arm64.exe#/forgelore.exe",
+      "hash": "6bac87332c3f638b1853411ac41ea418cedab2d06d05a417b848b568494556ca"
+    }
+  },
+  "bin": "forgelore.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": { "url": "https://github.com/forgeprint/forgelore/releases/download/v$version/forgelore_windows_amd64.exe#/forgelore.exe" },
+      "arm64": { "url": "https://github.com/forgeprint/forgelore/releases/download/v$version/forgelore_windows_arm64.exe#/forgelore.exe" }
+    },
+    "hash": { "url": "$baseurl/SHA256SUMS" }
+  }
+}
